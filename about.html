@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Giới Thiệu | Hồ Sơ Cá Nhân</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+    <div id="scroll-progress"></div>
+    <div id="loader"><div class="spinner"></div></div>
+    <div class="ambient-bg"><div class="glow-1"></div><div class="glow-2"></div></div>
+
+    <header id="header">
+        <nav class="navbar container" aria-label="Điều hướng chính">
+            <a href="index.html" class="logo"><span>P</span>ortfolio.</a>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Trang Chủ</a></li>
+                <li><a href="about.html" class="nav-link active">Giới Thiệu</a></li>
+                <li><a href="projects.html" class="nav-link">Dự Án</a></li>
+                <li><a href="reflection.html" class="nav-link">Tổng kết</a></li>
+            </ul>
+            <div class="hamburger" aria-label="Mở menu" tabindex="0">
+                <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="about" class="section" style="padding-top: 120px; min-height: 80vh;">
+            <div class="container">
+                <h2 class="section-title reveal fade-up">Giới Thiệu Bản Thân</h2>
+                <p class="section-subtitle reveal fade-up">Thông tin cá nhân, học vấn và kỹ năng của tôi.</p>
+                
+                <div class="about-grid">
+                    <div class="about-card glass reveal fade-up" style="transition-delay: 0.1s;">
+                        <div class="card-icon"><i class="fa-solid fa-id-card"></i></div>
+                        <h3>Thông Tin Cá Nhân</h3>
+                        <ul class="info-list">
+                            <li><strong>Họ và tên:</strong> Nguyễn Khánh Linh</li>
+                            <li><strong>Mã số sinh viên:</strong> 25050642</li>
+                            <li><strong>Ngành:</strong> Kinh tế phát triển</li>
+                            <li><strong>Trường:</strong> Đại học Kinh tế - Đại học quốc gia Hà Nội</li>
+                            <li><strong>Sở thích:</strong> Công nghệ, Đọc sách, Âm nhạc</li>                            
+                        </ul>
+                    </div>
+
+                    <div class="about-card glass reveal fade-up" style="transition-delay: 0.2s;">
+                        <div class="card-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+                        <h3>Mục Tiêu</h3>
+                        <p><strong>Mục tiêu học tập:</strong> Làm chủ các công cụ công nghệ số và vận dụng linh hoạt Trí tuệ nhân tạo để tối ưu hóa hiệu suất học tập, nghiên cứu.</p>
+                        <p><strong>Mục tiêu của portfolio:</strong>  Hệ thống hóa quy trình phát triển kỹ năng của bản thân, đồng thời tạo dựng minh chứng thực tế về năng lực số cho sự nghiệp tương lai. </p>
+                    </div>
+
+                    <div class="about-card glass skills-card reveal fade-up" style="transition-delay: 0.3s;">
+                        <div class="card-icon"><i class="fa-solid fa-code"></i></div>
+                        <h3>Kỹ Năng Nổi Bật</h3>
+                        
+                        <div class="skill">
+                            <div class="skill-info"><span>Tư Duy Phân Tích</span><span>85%</span></div>
+                            <div class="progress-bar-wrap"><div class="progress-bar" data-progress="85"></div></div>
+                        </div>
+                        <div class="skill">
+                            <div class="skill-info"><span>Kỹ Năng Nghiên Cứu</span><span>90%</span></div>
+                            <div class="progress-bar-wrap"><div class="progress-bar" data-progress="90"></div></div>
+                        </div>
+                        <div class="skill">
+                            <div class="skill-info"><span>Ứng Dụng AI</span><span>80%</span></div>
+                            <div class="progress-bar-wrap"><div class="progress-bar" data-progress="80"></div></div>
+                        </div>
+                        <div class="skill">
+                            <div class="skill-info"><span>Làm Việc Nhóm</span><span>95%</span></div>
+                            <div class="progress-bar-wrap"><div class="progress-bar" data-progress="95"></div></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <h2><span>P</span>ortfolio.</h2>
+                <p>Thiết kế và xây dựng bởi Nguyễn Khánh Linh.</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© <span id="year"></span> Nguyễn Khánh Linh. Bản quyền đã được bảo hộ.</p>
+        </div>
+    </footer>
+
+    <a href="#" id="back-to-top" aria-label="Lên đầu trang"><i class="fa-solid fa-arrow-up"></i></a>
+    <script src="js/script.js"></script>
+    <div id="magic-cursor" style="position: fixed; top: 0; left: 0; width: 25px; height: 25px; border: 2px solid #ff4d6d; border-radius: 50%; pointer-events: none; z-index: 99999; transform: translate(-50%, -50%); transition: width 0.15s, height 0.15s, background-color 0.15s;"></div>
+
+    <script>
+        const magicCursor = document.getElementById('magic-cursor');
+        
+        // Vòng tròn chạy theo chuột
+        document.addEventListener('mousemove', (e) => {
+            magicCursor.style.left = e.clientX + 'px';
+            magicCursor.style.top = e.clientY + 'px';
+        });
+
+        // Phình to khi click chuột xuống
+        document.addEventListener('mousedown', () => {
+            magicCursor.style.width = '45px';
+            magicCursor.style.height = '45px';
+            magicCursor.style.backgroundColor = 'rgba(255, 77, 109, 0.3)';
+        });
+
+        // Thu nhỏ lại khi nhả chuột ra
+        document.addEventListener('mouseup', () => {
+            magicCursor.style.width = '25px';
+            magicCursor.style.height = '25px';
+            magicCursor.style.backgroundColor = 'transparent';
+        });
+    </script>
+</body>
+</html>

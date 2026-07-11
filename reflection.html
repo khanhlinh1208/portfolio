@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tổng kết | Hồ Sơ Cá Nhân</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+    <div id="scroll-progress"></div>
+    <div id="loader"><div class="spinner"></div></div>
+    <div class="ambient-bg"><div class="glow-1"></div><div class="glow-2"></div></div>
+
+    <header id="header">
+        <nav class="navbar container" aria-label="Điều hướng chính">
+            <a href="index.html" class="logo"><span>P</span>ortfolio.</a>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Trang Chủ</a></li>
+                <li><a href="about.html" class="nav-link">Giới Thiệu</a></li>
+                <li><a href="projects.html" class="nav-link">Dự Án</a></li>
+                <li><a href="reflection.html" class="nav-link active">Tổng kết</a></li>
+            </ul>
+            <div class="hamburger" aria-label="Mở menu" tabindex="0">
+                <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="reflection" class="section" style="padding-top: 120px;">
+            <div class="container">
+                <h2 class="section-title reveal fade-up">Tổng kết & Đánh Giá</h2>
+                <p class="section-subtitle reveal fade-up">Nhìn lại hành trình và đúc kết kinh nghiệm.</p>
+                
+                <div class="timeline">
+                    <div class="timeline-item reveal fade-right">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content glass">
+                            <h3><i class="fa-solid fa-book-open"></i> Những gì tôi đã học</h3>
+                            <p>Thông qua chuỗi dự án, tôi đã nắm bắt được cách ứng dụng công nghệ và AI vào việc tối ưu hóa hiệu suất học tập và làm việc. Tôi hiểu rõ tầm quan trọng của việc quản lý thông tin có hệ thống và cách đặt câu hỏi (Prompt) chính xác.</p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item reveal fade-left">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content glass">
+                            <h3><i class="fa-solid fa-triangle-exclamation"></i> Khó khăn gặp phải</h3>
+                            <p>Giai đoạn đầu, việc kiểm chứng tính xác thực của thông tin do AI tạo ra tốn nhiều thời gian. Hơn nữa, việc phối hợp nhóm trực tuyến đôi khi gặp cản trở do sự khác biệt về lịch trình và công cụ sử dụng.</p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item reveal fade-right">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content glass">
+                            <h3><i class="fa-solid fa-lightbulb"></i> Giải pháp và ứng dụng</h3>
+                            <p>Tôi đã thiết lập các quy tắc rõ ràng khi làm việc nhóm, thống nhất sử dụng một nền tảng chung. Đối với AI, tôi áp dụng phương pháp kiểm tra chéo đa nguồn để đảm bảo độ tin cậy của dữ liệu.</p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item reveal fade-left">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content glass">
+                            <h3><i class="fa-solid fa-rocket"></i> Hướng cải thiện trong tương lai</h3>
+                            <p>Tôi dự định sẽ tìm hiểu sâu hơn về đạo đức AI và bảo mật dữ liệu. Đồng thời, tôi sẽ nâng cao kỹ năng tư duy phản biện để không bị phụ thuộc hoàn toàn vào các công cụ tự động hóa.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="personal-reflection glass reveal fade-up">
+                    <i class="fa-solid fa-quote-left quote-icon"></i>
+                    <p class="reflection-text">"Hành trình này không chỉ trang bị cho tôi công cụ kỹ thuật số, mà còn rèn luyện tư duy thích ứng. Công nghệ sẽ liên tục thay đổi, nhưng khả năng tự học và ứng dụng công nghệ một cách có trách nhiệm mới là chìa khóa vững chắc nhất cho tương lai."</p>
+                    <h4 class="reflection-author">- Cảm nhận cá nhân</h4>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <h2><span>P</span>ortfolio.</h2>
+                <p>Thiết kế và xây dựng bởi Nguyễn Khánh Linh.</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© <span id="year"></span> Nguyễn Khánh Linh. Bản quyền đã được bảo hộ.</p>
+        </div>
+    </footer>
+
+    <a href="#" id="back-to-top" aria-label="Lên đầu trang"><i class="fa-solid fa-arrow-up"></i></a>
+    <script src="js/script.js"></script>
+    <div id="magic-cursor" style="position: fixed; top: 0; left: 0; width: 25px; height: 25px; border: 2px solid #ff4d6d; border-radius: 50%; pointer-events: none; z-index: 99999; transform: translate(-50%, -50%); transition: width 0.15s, height 0.15s, background-color 0.15s;"></div>
+
+    <script>
+        const magicCursor = document.getElementById('magic-cursor');
+        
+        // Vòng tròn chạy theo chuột
+        document.addEventListener('mousemove', (e) => {
+            magicCursor.style.left = e.clientX + 'px';
+            magicCursor.style.top = e.clientY + 'px';
+        });
+
+        // Phình to khi click chuột xuống
+        document.addEventListener('mousedown', () => {
+            magicCursor.style.width = '45px';
+            magicCursor.style.height = '45px';
+            magicCursor.style.backgroundColor = 'rgba(255, 77, 109, 0.3)';
+        });
+
+        // Thu nhỏ lại khi nhả chuột ra
+        document.addEventListener('mouseup', () => {
+            magicCursor.style.width = '25px';
+            magicCursor.style.height = '25px';
+            magicCursor.style.backgroundColor = 'transparent';
+        });
+    </script>
+</body>
+</html>

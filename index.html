@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trang Chủ | Hồ Sơ Cá Nhân</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <link rel="stylesheet" href="css/style.css?v=1">
+    <link rel="stylesheet" href="css/responsive.css">
+<style>
+        .btn:hover {
+            box-shadow: 0 0 25px var(--primary-blue) !important;
+            transform: translateY(-4px) scale(1.05) !important;
+        }
+        .btn:active, .project-card:active {
+            transform: scale(0.95) !important;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.5) !important;
+            transition: transform 0.1s !important;
+        }
+        main {
+            animation: smoothLoad 0.8s cubic-bezier(0.25, 0.8, 0.25, 1) forwards !important;
+        }
+        @keyframes smoothLoad {
+            0% { opacity: 0; transform: translateY(15px); }
+            100% { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body>
+    <div id="scroll-progress"></div>
+    <div id="loader"><div class="spinner"></div></div>
+    <div class="ambient-bg"><div class="glow-1"></div><div class="glow-2"></div></div>
+
+    <header id="header">
+        <nav class="navbar container" aria-label="Điều hướng chính">
+            <a href="index.html" class="logo"><span>P</span>ortfolio.</a>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link active">Trang Chủ</a></li>
+                <li><a href="about.html" class="nav-link">Giới Thiệu</a></li>
+                <li><a href="projects.html" class="nav-link">Dự Án</a></li>
+                <li><a href="reflection.html" class="nav-link">Tổng kết</a></li>
+            </ul>
+            <div class="hamburger" aria-label="Mở menu" tabindex="0">
+                <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="section">
+            <div class="container home-container">
+                <div class="home-content reveal fade-up">
+                    <p class="greeting">Xin chào, tôi là</p>
+                    <h1 class="name">Nguyễn Khánh Linh</h1>
+                    <h2 class="university">Sinh viên Đại học Kinh tế - ĐHQGHN</h2>
+                    <h3 class="major">Chuyên ngành: <span class="highlight">Kinh tế phát triển</span></h3>
+                    
+                    <div class="typing-container">
+                        <span class="typing-static">Dự án </span>
+                        <span id="typing-text"></span><span class="cursor">|</span>
+                    </div>
+                    
+                    <p class="intro">Chào mừng bạn đến với không gian kỹ thuật số của tôi. Đây là nơi tôi lưu giữ những dự án, kiến thức và sự phát triển của bản thân trong suốt quá trình học tập tại giảng đường đại học.</p>
+                    
+                    <div class="btn-group">
+                        <a href="projects.html" class="btn btn-primary">Xem Dự Án</a>
+                    </div>
+                </div>
+                
+                <div class="home-image reveal fade-left">
+                    <div class="img-wrapper">
+                        <img src="assets/images/KLinh.jpg" alt="Ảnh đại diện" class="profile-pic">
+                        <div class="img-decor"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <h2><span>P</span>ortfolio.</h2>
+                <p>Thiết kế và xây dựng bởi Nguyễn Khánh Linh.</p>
+            </div>
+            <div class="footer-socials">
+                <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                <a href="#" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© <span id="year"></span> Nguyễn Khánh Linh. Bản quyền đã được bảo hộ.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+    <script src="js/script.js"></script>
+
+    <div id="magic-cursor" style="position: fixed; top: 0; left: 0; width: 25px; height: 25px; border: 2px solid #ff4d6d; border-radius: 50%; pointer-events: none; z-index: 99999; transform: translate(-50%, -50%); transition: width 0.15s, height 0.15s, background-color 0.15s;"></div>
+
+    <script>
+        const magicCursor = document.getElementById('magic-cursor');
+        
+        // Vòng tròn chạy theo chuột
+        document.addEventListener('mousemove', (e) => {
+            magicCursor.style.left = e.clientX + 'px';
+            magicCursor.style.top = e.clientY + 'px';
+        });
+
+        // Phình to khi click chuột xuống
+        document.addEventListener('mousedown', () => {
+            magicCursor.style.width = '45px';
+            magicCursor.style.height = '45px';
+            magicCursor.style.backgroundColor = 'rgba(255, 77, 109, 0.3)';
+        });
+
+        // Thu nhỏ lại khi nhả chuột ra
+        document.addEventListener('mouseup', () => {
+            magicCursor.style.width = '25px';
+            magicCursor.style.height = '25px';
+            magicCursor.style.backgroundColor = 'transparent';
+        });
+    </script>
+
+</body>
+</html>
+</body>
+</html>
